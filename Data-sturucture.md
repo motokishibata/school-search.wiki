@@ -11,6 +11,8 @@
             addmisionFee: <入学金（任意）>,  
             monthlyFee: <月額料金(任意）>,  
             tuitionFee: <受講料（任意）>,  
+            subplans: [<{プラン}>,...]（任意）
+          }
         ]  
       },  
       ...    

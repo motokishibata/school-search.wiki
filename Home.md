@@ -1,1 +1,12 @@
-Welcome to the school-search wiki!
+## Gitの運用方法
+- git-flowをベースにする（ややこしいけど経験のため）
+- master、developにマージする場合は、必ずプルリクエストでレビューしてから
+
+### 基本的な開発の流れ
+1. developブランチからfeatureブランチ派生
+2. featureブランチで修正、変更作業
+3. 作業完了後、プルリクエスト
+4. プルリクエストのレビュー後、developブランチにマージ
+5. マージ済みのfeatureブランチは削除
+6. developブランチをmasterブランチにマージ
+7. masterブランチでリリース
